@@ -1,1 +1,1 @@
-# Oil-Diversification-and-Subsidy
+A quantitative policy study examining Canadian crude oil export diversification as a strategic response to U.S. trade vulnerability. Using a two-good neoclassical growth model implemented in Dynare, the paper investigates endogenous exporter diversification decisions, delivery-cost subsidies, and their implications for macroeconomic performance and household welfare under U.S. tariffs.
